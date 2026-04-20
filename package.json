@@ -1,0 +1,10 @@
+{
+  "name": "gorempart-nodered",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node-red -p $PORT -u ./.nodered"
+  },
+  "dependencies": {
+    "node-red": "^4.0.9"
+  }
+}
