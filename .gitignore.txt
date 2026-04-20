@@ -1,2 +1,0 @@
-node_modules
-.nodered/.config.runtime.json
